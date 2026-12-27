@@ -8,6 +8,16 @@ This repository is a **portfolio copy** of a production app. It shows the code, 
 
 > **No open-source licence is granted.** The code is published so it can be read and discussed, not to be reused or redistributed.
 
+## In production
+Socratone is a live product, used by students preparing for Oxbridge interviews. As of December 2026, counting students only (admins, creators and test accounts excluded):
+
+- about 280 student sign-ups, around 150 of whom completed at least one practice session
+- about 2,500 completed practice sessions, roughly 550 hours of practice in total
+- more than 75 students completed ten or more sessions
+- a bank of over 400 questions
+
+These figures describe usage only. They are not claims about learning outcomes.
+
 ## What the app does
 
 - **Practice sessions.** A student opens a question and works through it with a voice tutor (OpenAI Realtime API over a server-side WebSocket relay) or by typing. Hints appear progressively; the tutor never reveals the model answer.
