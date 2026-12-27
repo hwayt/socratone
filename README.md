@@ -4,6 +4,8 @@ A web app for practising open-ended interview and problem-solving questions with
 
 This repository is a **portfolio copy** of a production app. It shows the code, the database schema and the security model.
 
+The active website can be accessed at www.socratone.com. The project received $2000 from the Wharton Innovation Fund to finance development and the purchase of questions.
+
 > **The course content is not included.** The real question bank, model answers, hints, diagrams, course images, tutor prompts, user data and operational notes have all been left out. `supabase/seed.sql` contains three short questions invented for this repo so the app has something to show. The database schema is written out fresh in `supabase/migrations/` and contains no data.
 
 > **No open-source licence is granted.** The code is published so it can be read and discussed, not to be reused or redistributed.
